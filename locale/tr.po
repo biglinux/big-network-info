@@ -999,7 +999,7 @@ msgstr "MAC adresini kopyala"
 #
 # File: big-network-info/src/gui/components.py, line: 566
 msgid "Vendor"
-msgstr "Satıcı"
+msgstr "Üretici"
 
 #
 # File: big-network-info/src/gui/components.py, line: 571
@@ -2406,3 +2406,47 @@ msgstr "MAC adresleri alınıyor..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "ana bilgisayarlar"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Yanıt Süresi"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Hizmetler"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Ağ aralığını algıla"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP Adresi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC Adresi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Algılanmadı"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Üretici:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Yanıt Süresi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Algılanan Hizmetler:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Sayı"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Yüzde"

@@ -2762,3 +2762,47 @@ msgstr "Получение MAC-адресов..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "хосты"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Время отклика"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Службы"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Определить диапазон сети"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-адрес:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-адрес:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Не обнаружено"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Поставщик:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Время отклика:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Обнаруженные службы:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Количество"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Процент"

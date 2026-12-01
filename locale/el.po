@@ -2762,3 +2762,47 @@ msgstr "Λήψη διευθύνσεων MAC..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "φιλοξενούμενοι"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Χρόνος απόκρισης"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Υπηρεσίες"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Εντοπισμός εύρους δικτύου"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "Διεύθυνση IP:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "Διεύθυνση MAC:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Δεν εντοπίστηκε"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Προμηθευτής:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Χρόνος απόκρισης:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Υπηρεσίες που εντοπίστηκαν:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Πλήθος"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Ποσοστό"

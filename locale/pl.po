@@ -2227,3 +2227,47 @@ msgstr "Pobieranie adresów MAC..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "hosty"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Czas odpowiedzi"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Usługi"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Wykryj zakres sieci"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "Adres IP:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "Adres MAC:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nie wykryto"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Dostawca:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Czas odpowiedzi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Wykryte usługi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Liczba"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Procent"

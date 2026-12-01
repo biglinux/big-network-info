@@ -2663,3 +2663,47 @@ msgstr "Hämtar MAC-adresser..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "värdar"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Svarstid"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Tjänster"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Identifiera nätverksområde"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-adress:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-adress:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Inte identifierad"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Leverantör:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Svarstid:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Identifierade tjänster:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Antal"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Procent"

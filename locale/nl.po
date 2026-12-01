@@ -2762,3 +2762,47 @@ msgstr "MAC-adressen ophalen..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "hosts"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Reactietijd"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Diensten"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Netwerkbereik detecteren"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-adres:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-adres:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Niet gedetecteerd"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Leverancier:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Reactietijd:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Gedetecteerde diensten:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Aantal"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Percentage"

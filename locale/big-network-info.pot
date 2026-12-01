@@ -2239,3 +2239,47 @@ msgstr  ""
 # File: big-network-info/src/big_network_info/core/scanner.py, line: 1473
 msgid   "hosts"
 msgstr  ""
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr ""
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr ""
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr ""
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr ""

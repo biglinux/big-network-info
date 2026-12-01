@@ -979,7 +979,7 @@ msgstr "Kopírovať MAC adresu"
 #
 # File: big-network-info/src/gui/components.py, line: 566
 msgid "Vendor"
-msgstr "Predajca"
+msgstr "Výrobca"
 
 #
 # File: big-network-info/src/gui/components.py, line: 571
@@ -2720,3 +2720,47 @@ msgstr "Získavanie MAC adries..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "hostitelia"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Čas odozvy"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Služby"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Zistiť rozsah siete"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP adresa:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC adresa:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nezistené"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Výrobca:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Čas odozvy:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Zistené služby:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Počet"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Percento"

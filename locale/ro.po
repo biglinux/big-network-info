@@ -2764,3 +2764,47 @@ msgstr "Obținerea adreselor MAC..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "gazde"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Timp de răspuns"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Servicii"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Detectează intervalul rețelei"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "Adresă IP:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "Adresă MAC:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nedetectat"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Furnizor:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Timp de răspuns:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Servicii detectate:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Număr"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Procent"

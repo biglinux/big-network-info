@@ -2212,3 +2212,47 @@ msgstr "MAC-címek lekérése..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "gazdák"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Válaszidő"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Szolgáltatások"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Hálózati tartomány észlelése"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-cím:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-cím:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nem észlelt"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Szállító:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Válaszidő:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Észlelt szolgáltatások:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Darabszám"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Százalék"

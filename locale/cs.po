@@ -2410,3 +2410,47 @@ msgstr "Získávání MAC adres..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "hostitelé"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Doba odezvy"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Služby"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Zjistit rozsah sítě"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP adresa:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC adresa:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nezjištěno"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Dodavatel:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Doba odezvy:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Zjištěné služby:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Počet"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Procento"

@@ -2764,3 +2764,47 @@ msgstr "Henter MAC-adresser..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "vertere"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Svartid"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Tjenester"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Finn nettverksområde"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-adresse:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-adresse:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Ikke oppdaget"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Leverandør:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Svartid:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Oppdagede tjenester:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Antall"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Prosent"

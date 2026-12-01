@@ -2350,3 +2350,47 @@ msgstr "מקבל כתובות MAC..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "מארחים"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "זמן תגובה"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "שירותים"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "זיהוי טווח הרשת"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "כתובת IP:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "כתובת MAC:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "לא זוהה"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "ספק:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "זמן תגובה:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "שירותים שזוהו:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "כמות"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "אחוז"
