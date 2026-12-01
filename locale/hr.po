@@ -1827,7 +1827,7 @@ msgstr "Neuspjeh u provjeri vanjske IP adrese:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Riješeno: {domene}"
+msgstr "Riješeno: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693

@@ -2384,13 +2384,13 @@ msgstr "Falha ao verificar IP externo:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Resolvido: {domínios}"
+msgstr "Resolvido: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
 #, python-brace-format
 msgid "Failed to resolve any test domains: {domains}"
-msgstr "Falha ao resolver quaisquer domínios de teste: {domínios}"
+msgstr "Falha ao resolver quaisquer domínios de teste: {domains}"
 
 #
 # File: big-network-info/usr/share/biglinux/network-info/src/core/network_diagnostics.py, line: 694

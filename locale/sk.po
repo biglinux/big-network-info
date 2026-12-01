@@ -2343,7 +2343,7 @@ msgstr "Nepodarilo sa skontrolovať externú IP:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Riešené: {domény}"
+msgstr "Riešené: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693

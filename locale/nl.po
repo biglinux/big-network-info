@@ -2385,13 +2385,13 @@ msgstr "Kon externe IP niet controleren:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Opgelost: {domeinen}"
+msgstr "Opgelost: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
 #, python-brace-format
 msgid "Failed to resolve any test domains: {domains}"
-msgstr "Kon niet alle testdomeinen oplossen: {domeinen}"
+msgstr "Kon niet alle testdomeinen oplossen: {domains}"
 
 #
 # File: big-network-info/usr/share/biglinux/network-info/src/core/network_diagnostics.py, line: 694

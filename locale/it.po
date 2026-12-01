@@ -2387,7 +2387,7 @@ msgstr "Impossibile controllare l'IP esterno:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Risolto: {domini}"
+msgstr "Risolto: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693

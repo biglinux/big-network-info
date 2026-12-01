@@ -1947,13 +1947,13 @@ msgstr "Mislykkedes med at tjekke ekstern IP:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Løst: {domæner}"
+msgstr "Løst: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
 #, python-brace-format
 msgid "Failed to resolve any test domains: {domains}"
-msgstr "Mislykkedes med at løse nogen testdomæner: {domæner}"
+msgstr "Mislykkedes med at løse nogen testdomæner: {domains}"
 
 #
 # File: big-network-info/usr/share/biglinux/network-info/src/core/network_diagnostics.py, line: 694

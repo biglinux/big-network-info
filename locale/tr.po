@@ -1945,7 +1945,7 @@ msgstr "Dış IP kontrolü başarısız oldu:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Çözüldü: {alanlar}"
+msgstr "Çözüldü: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
