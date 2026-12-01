@@ -87,7 +87,7 @@ msgstr "복사됨!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "빅 네트워크 정보 - 네트워크 스캐너"
+msgstr "Big Network Info - 네트워크 스캐너"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90

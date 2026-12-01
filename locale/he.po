@@ -87,7 +87,7 @@ msgstr "הועתק!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "מידע רשת גדול - סורק רשת"
+msgstr "Big Network Info - סורק רשת"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90

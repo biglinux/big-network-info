@@ -87,7 +87,7 @@ msgstr "Kopyalandı!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Büyük Ağ Bilgisi - Ağ Tarayıcı"
+msgstr "Big Network Info - Ağ Tarayıcı"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90

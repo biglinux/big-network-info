@@ -89,7 +89,7 @@ msgstr "Afrit!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Stórnetþjónusta - Netaskanni"
+msgstr "Big Network Info - Netaskanni"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90

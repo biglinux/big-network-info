@@ -87,7 +87,7 @@ msgstr "Zkopírováno!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Velká síťová informace - Skenovač sítě"
+msgstr "Big Network Info - Skenovač sítě"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90

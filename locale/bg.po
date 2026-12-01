@@ -87,7 +87,7 @@ msgstr "Копирано!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Голяма мрежова информация - Скенер на мрежата"
+msgstr "Big Network Info - Скенер на мрежата"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90

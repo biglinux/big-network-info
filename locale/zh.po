@@ -87,7 +87,7 @@ msgstr "已复制！"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "大网络信息 - 网络扫描仪"
+msgstr "Big Network Info - 网络扫描仪"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90

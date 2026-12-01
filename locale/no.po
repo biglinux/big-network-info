@@ -87,7 +87,7 @@ msgstr "Kopiert!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Stort Nettverksinfo - Nettverksskanner"
+msgstr "Big Network Info - Nettverksskanner"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
