@@ -901,16 +901,22 @@ class NetworkScannerApp(Adw.Application):
         threading.Thread(target=detect_worker, daemon=True).start()
 
         self.range_row.set_show_apply_button(False)
-        # Highlight entry in a card and center it with constrained width
-        self.range_row.add_css_class("card")
-        self.range_row.set_halign(Gtk.Align.CENTER)
-        self.range_row.set_size_request(360, -1)
         auto_btn = Gtk.Button()
         auto_btn.set_icon_name("find-location-symbolic")
         auto_btn.add_css_class("flat")
+        auto_btn.set_valign(Gtk.Align.CENTER)
+        auto_btn.set_tooltip_text(_("Detect network range"))
+        auto_btn.update_property(
+            [Gtk.AccessibleProperty.LABEL], [_("Detect network range")]
+        )
         auto_btn.connect("clicked", self.on_auto_detect)
         self.range_row.add_suffix(auto_btn)
-        container.append(self.range_row)
+        range_list = Gtk.ListBox(selection_mode=Gtk.SelectionMode.NONE)
+        range_list.add_css_class("boxed-list")
+        range_list.set_halign(Gtk.Align.CENTER)
+        range_list.set_size_request(360, -1)
+        range_list.append(self.range_row)
+        container.append(range_list)
 
         # Action button
         action_btn = Gtk.Button(label=_("Start Scan"))
