@@ -29,6 +29,11 @@ from .wifi_analyzer import WiFiAnalyzerView
 from ..utils.pdf_exporter import PDFExporter
 
 
+# An imported service file names its own access method; only these reach
+# xdg-open, so it cannot be made to open a local file or pass an option.
+XDG_OPEN_SCHEMES = frozenset({"smb", "ftp", "sftp", "rdp", "vnc"})
+
+
 class NetworkScannerApp(Adw.Application):
     """Main application class for the network scanner."""
 
@@ -331,7 +336,7 @@ class NetworkScannerApp(Adw.Application):
             elif service.access_method == "https":
                 url = f"https://{ip}:{service.port}"
                 webbrowser.open(url)
-            elif service.access_method:
+            elif service.access_method in XDG_OPEN_SCHEMES:
                 # xdg-open hands smb and ftp to the file manager, which GIO
                 # cannot do without a gvfs mount, and rdp and vnc to KRDC.
                 if service.access_method == "smb":
