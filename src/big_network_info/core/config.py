@@ -354,9 +354,14 @@ class ConfigManager:
             imported_count = 0
             for service_data in data.get("custom_services", []):
                 try:
+                    port = service_data["port"]
+                    # The port goes into the address Open hands to the browser
+                    # or xdg-open; anything but a port number is refused.
+                    if type(port) is not int or not 1 <= port <= 65535:
+                        continue
                     service = ServiceInfo(
                         name=service_data["name"],
-                        port=service_data["port"],
+                        port=port,
                         protocol=service_data["protocol"],
                         description=service_data["description"],
                         access_method=service_data.get("access_method", ""),
