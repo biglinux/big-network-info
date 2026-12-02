@@ -463,9 +463,7 @@ class NetworkScanner:
         # TP-Link (network equipment)
         "14CC20": "TP-LINK TECHNOLOGIES CO.,LTD.",
         "1C3BF3": "TP-LINK TECHNOLOGIES CO.,LTD.",
-        "44D9E7": "TP-LINK TECHNOLOGIES CO.,LTD.",
         "50BD5F": "TP-LINK TECHNOLOGIES CO.,LTD.",
-        "500FF5": "TP-LINK TECHNOLOGIES CO.,LTD.",
         "60E327": "TP-LINK TECHNOLOGIES CO.,LTD.",
         "6466B3": "TP-LINK TECHNOLOGIES CO.,LTD.",
         "90F652": "TP-LINK TECHNOLOGIES CO.,LTD.",
