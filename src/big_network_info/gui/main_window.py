@@ -331,15 +331,13 @@ class NetworkScannerApp(Adw.Application):
             elif service.access_method == "https":
                 url = f"https://{ip}:{service.port}"
                 webbrowser.open(url)
-            elif service.access_method == "smb":
-                url = f"smb://{ip}"
-                subprocess.Popen(
-                    ["xdg-open", url],
-                    stdout=subprocess.DEVNULL,
-                    stderr=subprocess.DEVNULL,
-                )
-            elif service.access_method == "ftp":
-                url = f"ftp://{ip}:{service.port}"
+            elif service.access_method:
+                # xdg-open hands smb and ftp to the file manager, which GIO
+                # cannot do without a gvfs mount, and rdp and vnc to KRDC.
+                if service.access_method == "smb":
+                    url = f"smb://{ip}"
+                else:
+                    url = f"{service.access_method}://{ip}:{service.port}"
                 subprocess.Popen(
                     ["xdg-open", url],
                     stdout=subprocess.DEVNULL,
