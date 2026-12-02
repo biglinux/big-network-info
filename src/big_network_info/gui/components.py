@@ -1014,69 +1014,62 @@ class ScanResultsView(Gtk.Box):
             print(f"Failed to copy to clipboard: {e}")
 
     def show_ssh_dialog(self, ip: str, port: int = 22) -> None:
-        """
-        Show SSH connection dialog to get username.
-
-        Args:
-            ip: Target IP address
-            port: SSH port (default 22)
-        """
-        # Create dialog
-        dialog = Adw.AlertDialog.new(
+        """Ask for the SSH user, then open the connection in a terminal."""
+        self._ask_username(
             _("SSH Connection"),
             _("Connect to") + f" {ip}:{port}",
+            _("This will open SSH connection in your terminal"),
+            _("Connect"),
+            lambda username: self.open_ssh_terminal_with_user(ip, port, username),
         )
 
-        # Create content box
+    def _ask_username(
+        self,
+        heading: str,
+        body: str,
+        note: str,
+        connect_label: str,
+        on_connect: Callable[[str], None],
+    ) -> None:
+        dialog = Adw.AlertDialog.new(heading, body)
+
         content_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         content_box.set_margin_start(12)
         content_box.set_margin_end(12)
         content_box.set_margin_top(12)
         content_box.set_margin_bottom(12)
 
-        # Username entry
         username_label = Gtk.Label(label=_("Username:"))
         username_label.set_halign(Gtk.Align.START)
         content_box.append(username_label)
 
         username_entry = Gtk.Entry()
         username_entry.set_placeholder_text(_("Enter username (e.g., root, admin, pi)"))
-        username_entry.set_text("root")  # Common default
+        username_entry.set_text("root")
+        username_entry.set_activates_default(True)
+        username_label.set_mnemonic_widget(username_entry)
         content_box.append(username_entry)
 
-        # Info label
-        info_label = Gtk.Label(
-            label=_("This will open SSH connection in your terminal")
-        )
+        info_label = Gtk.Label(label=note)
         info_label.add_css_class("dim-label")
         info_label.add_css_class("caption")
         content_box.append(info_label)
 
-        # Set the content
         dialog.set_extra_child(content_box)
-
-        # Add buttons
         dialog.add_response("cancel", _("Cancel"))
-        dialog.add_response("connect", _("Connect"))
+        dialog.add_response("connect", connect_label)
         dialog.set_response_appearance("connect", Adw.ResponseAppearance.SUGGESTED)
+        dialog.set_default_response("connect")
+        dialog.set_close_response("cancel")
 
-        # Handle response
         def on_response(dialog, response):
             if response == "connect":
-                username = username_entry.get_text().strip()
-                if username:
-                    self.open_ssh_terminal_with_user(ip, port, username)
-                else:
-                    self.open_ssh_terminal_with_user(ip, port, "root")
+                on_connect(username_entry.get_text().strip() or "root")
 
-        dialog.set_close_response("cancel")
         dialog.connect("response", on_response)
-
-        # Focus the entry and select all text
-        username_entry.grab_focus()
-        username_entry.select_region(0, -1)
-
         dialog.present(self.get_root())
+        dialog.set_focus(username_entry)
+        username_entry.select_region(0, -1)
 
     def open_ssh_terminal_with_user(self, ip: str, port: int, username: str) -> None:
         """
@@ -1310,68 +1303,14 @@ class ScanResultsView(Gtk.Box):
         popover.popup()
 
     def open_sftp_files(self, ip: str, port: int = 22) -> None:
-        """
-        Open SFTP connection in file manager.
-
-        Args:
-            ip: Target IP address
-            port: SSH/SFTP port (default 22)
-        """
-        # Create dialog for username
-        dialog = Adw.AlertDialog.new(
-            _("SFTP Connection"), _("Connect to SFTP at") + f" {ip}:{port}"
+        """Ask for the SFTP user, then open the folder in the file manager."""
+        self._ask_username(
+            _("SFTP Connection"),
+            _("Connect to SFTP at") + f" {ip}:{port}",
+            _("This will open SFTP connection in your file manager"),
+            _("Open SFTP"),
+            lambda username: self.open_sftp_with_user(ip, port, username),
         )
-
-        # Create content box
-        content_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
-        content_box.set_margin_start(12)
-        content_box.set_margin_end(12)
-        content_box.set_margin_top(12)
-        content_box.set_margin_bottom(12)
-
-        # Username entry
-        username_label = Gtk.Label(label=_("Username:"))
-        username_label.set_halign(Gtk.Align.START)
-        content_box.append(username_label)
-
-        username_entry = Gtk.Entry()
-        username_entry.set_placeholder_text(_("Enter username (e.g., root, admin, pi)"))
-        username_entry.set_text("root")  # Common default
-        content_box.append(username_entry)
-
-        # Info label
-        info_label = Gtk.Label(
-            label=_("This will open SFTP connection in your file manager")
-        )
-        info_label.add_css_class("dim-label")
-        info_label.add_css_class("caption")
-        content_box.append(info_label)
-
-        # Set the content
-        dialog.set_extra_child(content_box)
-
-        # Add buttons
-        dialog.add_response("cancel", _("Cancel"))
-        dialog.add_response("connect", _("Open SFTP"))
-        dialog.set_response_appearance("connect", Adw.ResponseAppearance.SUGGESTED)
-
-        # Handle response
-        def on_response(dialog, response):
-            if response == "connect":
-                username = username_entry.get_text().strip()
-                if username:
-                    self.open_sftp_with_user(ip, port, username)
-                else:
-                    self.open_sftp_with_user(ip, port, "root")
-
-        dialog.set_close_response("cancel")
-        dialog.connect("response", on_response)
-
-        # Focus the entry and select all text
-        username_entry.grab_focus()
-        username_entry.select_region(0, -1)
-
-        dialog.present(self.get_root())
 
     def open_sftp_with_user(self, ip: str, port: int, username: str) -> None:
         """
