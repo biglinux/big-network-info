@@ -41,6 +41,9 @@ class WiFiScanner:
         self.networks_history: Dict[str, List[WiFiNetwork]] = {}
         self.scanning = False
         self.scan_thread: Optional[threading.Thread] = None
+        # Ends the wait between scans. Each start makes its own, so a worker
+        # still in nmcli after a stop cannot be revived by the next start.
+        self._stop = threading.Event()
         self.scan_interval = 1.0  # Default 1 second
         self.max_history_minutes = 10  # Keep 10 minutes of history
         self.callbacks = []
@@ -275,11 +278,13 @@ class WiFiScanner:
                 if not self.networks_history[ssid]:
                     del self.networks_history[ssid]
 
-    def _scan_loop(self):
+    def _scan_loop(self, stop: threading.Event):
         """Main scanning loop"""
-        while self.scanning:
+        while not stop.is_set():
             try:
                 networks = self.scan_networks()
+                if stop.is_set():
+                    break
                 current_time = datetime.now()
 
                 with self.lock:
@@ -346,11 +351,8 @@ class WiFiScanner:
             except Exception as e:
                 logging.error(f"Error in WiFi scan loop: {e}")
 
-            # Wait for next scan
-            for _ in range(int(self.scan_interval * 10)):
-                if not self.scanning:
-                    break
-                time.sleep(0.1)
+            if stop.wait(self.scan_interval):
+                break
 
     def start_scanning(self):
         """Start continuous WiFi scanning"""
@@ -358,13 +360,17 @@ class WiFiScanner:
             return
 
         self.scanning = True
-        self.scan_thread = threading.Thread(target=self._scan_loop, daemon=True)
+        self._stop = threading.Event()
+        self.scan_thread = threading.Thread(
+            target=self._scan_loop, args=(self._stop,), daemon=True
+        )
         self.scan_thread.start()
         logging.info("WiFi scanning started")
 
     def stop_scanning(self):
         """Stop WiFi scanning"""
         self.scanning = False
+        self._stop.set()
         if self.scan_thread and self.scan_thread.is_alive():
             self.scan_thread.join(timeout=2)
         logging.info("WiFi scanning stopped")
