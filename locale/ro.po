@@ -2808,3 +2808,8 @@ msgstr "Număr"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "Procent"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Niciun program instalat nu deschide adrese {scheme}."

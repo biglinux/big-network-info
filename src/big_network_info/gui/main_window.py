@@ -343,6 +343,19 @@ class NetworkScannerApp(Adw.Application):
                     url = f"smb://{ip}"
                 else:
                     url = f"{service.access_method}://{ip}:{service.port}"
+                # The file manager takes smb and ftp through xdg-open with no
+                # handler of its own; rdp and vnc need a client, and xdg-open
+                # fails silently without one.
+                if (
+                    service.access_method in ("rdp", "vnc")
+                    and Gio.AppInfo.get_default_for_uri_scheme(service.access_method) is None
+                ):
+                    self.show_error_dialog(
+                        _("No installed program opens {scheme} addresses.").format(
+                            scheme=service.access_method.upper()
+                        )
+                    )
+                    return
                 subprocess.Popen(
                     ["xdg-open", url],
                     stdout=subprocess.DEVNULL,

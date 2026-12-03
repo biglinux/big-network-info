@@ -2812,3 +2812,8 @@ msgstr "台数"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "割合"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "{scheme} アドレスを開くプログラムがインストールされていません。"

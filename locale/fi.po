@@ -2896,3 +2896,8 @@ msgstr "Määrä"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "Prosenttiosuus"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Mikään asennettu ohjelma ei avaa {scheme}-osoitteita."

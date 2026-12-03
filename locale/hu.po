@@ -2256,3 +2256,8 @@ msgstr "Darabszám"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "Százalék"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Egyetlen telepített program sem nyitja meg a(z) {scheme} címeket."

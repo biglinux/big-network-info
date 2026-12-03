@@ -2278,3 +2278,8 @@ msgstr "개수"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "비율"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "{scheme} 주소를 여는 프로그램이 설치되어 있지 않습니다."

@@ -2248,3 +2248,8 @@ msgstr "Broj"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "Postotak"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Nijedan instalirani program ne otvara {scheme} adrese."

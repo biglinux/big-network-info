@@ -2394,3 +2394,8 @@ msgstr "כמות"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "אחוז"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "אין תוכנה מותקנת שפותחת כתובות {scheme}."

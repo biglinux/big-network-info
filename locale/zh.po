@@ -2808,3 +2808,8 @@ msgstr "数量"
 #: src/big_network_info/utils/pdf_exporter.py
 msgid "Percentage"
 msgstr "百分比"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "没有已安装的程序可以打开 {scheme} 地址。"
