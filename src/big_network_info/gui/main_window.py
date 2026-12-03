@@ -1236,11 +1236,17 @@ class NetworkScannerApp(Adw.Application):
         explicit destroy() is needed.
         """
         if response == "open":
-            try:
-                # Try to open the PDF with the default application
-                subprocess.run(["xdg-open", file_path], check=True)
-            except Exception as e:
-                self.show_error_dialog(_("Failed to open PDF") + f": {str(e)}")
+            launcher = Gtk.FileLauncher.new(Gio.File.new_for_path(file_path))
+            launcher.launch(self.window, None, self._on_pdf_launched)
+
+    def _on_pdf_launched(
+        self, launcher: Gtk.FileLauncher, result: Gio.AsyncResult
+    ) -> None:
+        try:
+            launcher.launch_finish(result)
+        except GLib.Error as error:
+            if not error.matches(Gtk.dialog_error_quark(), Gtk.DialogError.DISMISSED):
+                self.show_error_dialog(_("Failed to open PDF") + f": {error.message}")
 
     def on_export_diagnostics_pdf(self, button: Gtk.Button) -> None:
         """Handle diagnostics PDF export button click."""
