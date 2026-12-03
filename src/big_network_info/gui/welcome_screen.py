@@ -188,6 +188,10 @@ class WelcomeScreen(Adw.Window):
         startup_box.append(startup_label)
 
         self.startup_switch = Gtk.Switch()
+        self.startup_switch.update_relation(
+            [Gtk.AccessibleRelation.LABELLED_BY],
+            [Gtk.AccessibleList.new_from_list([startup_label])],
+        )
         self.startup_switch.connect("notify::active", self.on_startup_switch_toggled)
         startup_box.append(self.startup_switch)
 
