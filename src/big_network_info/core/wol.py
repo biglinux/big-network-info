@@ -4,7 +4,6 @@ Sends magic packets to wake up network devices remotely.
 """
 
 import socket
-import struct
 import re
 from typing import Optional
 

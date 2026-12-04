@@ -89,7 +89,7 @@ msgstr "Afrit!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Stórnetþjónusta - Netaskanni"
+msgstr "Big Network Info - Netaskanni"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -316,7 +316,7 @@ msgstr "Skoðaðu netið þitt til að finna tæki og þjónustu."
 #
 # File: big-network-info/usr/share/biglinux/network-info/src/gui/main_window.py, line: 839
 msgid "Network Range"
-msgstr "Netfangsvið"
+msgstr "Vistfangasvið"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 863
@@ -1007,7 +1007,7 @@ msgstr "Upplýsingar um tæki"
 #
 # File: big-network-info/src/gui/components.py, line: 532
 msgid "IP Address"
-msgstr "IP heimilisfang"
+msgstr "IP-vistfang"
 
 #
 # File: big-network-info/src/gui/components.py, line: 537
@@ -1017,7 +1017,7 @@ msgstr "Kópa IP heimilisfang"
 #
 # File: big-network-info/src/gui/components.py, line: 549
 msgid "MAC Address"
-msgstr "MAC heimilisfang"
+msgstr "MAC-vistfang"
 
 #
 # File: big-network-info/src/gui/components.py, line: 554
@@ -1027,7 +1027,7 @@ msgstr "Afrita MAC heimilisfang"
 #
 # File: big-network-info/src/gui/components.py, line: 566
 msgid "Vendor"
-msgstr "Birgðir"
+msgstr "Framleiðandi"
 
 #
 # File: big-network-info/src/gui/components.py, line: 571
@@ -2780,3 +2780,52 @@ msgstr "Að fá MAC heimildir..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "gestirðir"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Svartími"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Þjónustur"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Greina vistfangasvið"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-vistfang:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-vistfang:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Ekki greint"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Framleiðandi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Svartími:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Greindar þjónustur:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Fjöldi"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Hlutfall"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Ekkert uppsett forrit opnar {scheme}-vistföng."

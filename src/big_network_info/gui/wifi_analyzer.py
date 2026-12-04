@@ -815,6 +815,10 @@ class WiFiAnalyzerView(Gtk.Box):
         hidden_box.append(hidden_label)
 
         self.hidden_switch = Gtk.Switch()
+        self.hidden_switch.update_relation(
+            [Gtk.AccessibleRelation.LABELLED_BY],
+            [Gtk.AccessibleList.new_from_list([hidden_label])],
+        )
         self.hidden_switch.set_active(False)
         self.hidden_switch.connect("notify::active", self._on_hidden_switch_toggled)
         # Disable switch if no WiFi adapter is detected

@@ -2387,7 +2387,7 @@ msgstr "Impossibile controllare l'IP esterno:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Risolto: {domini}"
+msgstr "Risolto: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
@@ -2766,3 +2766,52 @@ msgstr "Ottenendo indirizzi MAC..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "host"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Tempo di risposta"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Servizi"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Rileva l'intervallo di rete"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "Indirizzo IP:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "Indirizzo MAC:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Non rilevato"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Fornitore:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Tempo di risposta:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Servizi rilevati:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Numero"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Percentuale"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Nessun programma installato apre gli indirizzi {scheme}."

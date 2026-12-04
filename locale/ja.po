@@ -87,7 +87,7 @@ msgstr "コピーしました！"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "ビッグネットワーク情報 - ネットワークスキャナー"
+msgstr "Big Network Info - ネットワークスキャナー"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -2768,3 +2768,52 @@ msgstr "MACアドレスを取得中..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "ホスト"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "応答時間"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "サービス"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "ネットワーク範囲を検出"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IPアドレス:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MACアドレス:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "未検出"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "ベンダー:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "応答時間:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "検出されたサービス:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "台数"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "割合"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "{scheme} アドレスを開くプログラムがインストールされていません。"

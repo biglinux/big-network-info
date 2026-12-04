@@ -2240,3 +2240,52 @@ msgstr "Getting MAC addresses..."
 # File: big-network-info/src/big_network_info/core/scanner.py, line: 1473
 msgid "hosts"
 msgstr "hosts"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Response Time"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Services"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Detect network range"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP Address:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC Address:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Not detected"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Vendor:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Response Time:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Services Detected:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Count"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Percentage"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "No installed program opens {scheme} addresses."

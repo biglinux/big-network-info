@@ -87,7 +87,7 @@ msgstr "Kopioitu!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Suuri verkko-info - Verkkoskanneri"
+msgstr "Big Network Info - Verkkoskanneri"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -312,7 +312,7 @@ msgstr "Skannaa verkkoasi löytääksesi laitteet ja palvelut."
 #
 # File: big-network-info/usr/share/biglinux/network-info/src/gui/main_window.py, line: 839
 msgid "Network Range"
-msgstr "Verkkoväli"
+msgstr "Verkon osoitealue"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 863
@@ -2852,3 +2852,52 @@ msgstr "Hankitaan MAC-osoitteita..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "isännät"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Vasteaika"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Palvelut"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Tunnista verkon osoitealue"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-osoite:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-osoite:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Ei tunnistettu"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Toimittaja:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Vasteaika:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Tunnistetut palvelut:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Määrä"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Prosenttiosuus"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Mikään asennettu ohjelma ei avaa {scheme}-osoitteita."

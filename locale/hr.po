@@ -87,7 +87,7 @@ msgstr "Kopirano!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Velike mrežne informacije - Skener mreže"
+msgstr "Big Network Info - Skener mreže"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -1827,7 +1827,7 @@ msgstr "Neuspjeh u provjeri vanjske IP adrese:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Riješeno: {domene}"
+msgstr "Riješeno: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
@@ -2204,3 +2204,52 @@ msgstr "Dohvaćanje MAC adresa..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "domaćini"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Vrijeme odziva"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Usluge"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Otkrij mrežni opseg"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP adresa:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC adresa:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nije otkriveno"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Dobavljač:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Vrijeme odziva:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Otkrivene usluge:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Broj"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Postotak"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Nijedan instalirani program ne otvara {scheme} adrese."

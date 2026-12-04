@@ -87,7 +87,7 @@ msgstr "Kopiert!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Große Netzwerkinfo - Netzwerkscanner"
+msgstr "Big Network Info - Netzwerkscanner"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -1021,7 +1021,7 @@ msgstr "MAC-Adresse kopieren"
 #
 # File: big-network-info/src/gui/components.py, line: 566
 msgid "Vendor"
-msgstr "Anbieter"
+msgstr "Hersteller"
 
 #
 # File: big-network-info/src/gui/components.py, line: 571
@@ -2762,3 +2762,52 @@ msgstr "MAC-Adressen werden abgerufen..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "Hosts"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Antwortzeit"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Dienste"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Netzwerkbereich erkennen"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-Adresse:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-Adresse:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nicht erkannt"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Hersteller:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Antwortzeit:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Erkannte Dienste:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Anzahl"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Prozent"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Kein installiertes Programm öffnet {scheme}-Adressen."

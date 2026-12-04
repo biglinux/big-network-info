@@ -87,7 +87,7 @@ msgstr "Kopiert!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Stort Nettverksinfo - Nettverksskanner"
+msgstr "Big Network Info - Nettverksskanner"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -2387,13 +2387,13 @@ msgstr "Feilet å sjekke ekstern IP:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Løst: {domener}"
+msgstr "Løst: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
 #, python-brace-format
 msgid "Failed to resolve any test domains: {domains}"
-msgstr "Kunne ikke løse noen testdomener: {domener}"
+msgstr "Kunne ikke løse noen testdomener: {domains}"
 
 #
 # File: big-network-info/usr/share/biglinux/network-info/src/core/network_diagnostics.py, line: 694
@@ -2764,3 +2764,52 @@ msgstr "Henter MAC-adresser..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "vertere"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Svartid"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Tjenester"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Finn nettverksområde"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-adresse:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-adresse:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Ikke oppdaget"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Leverandør:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Svartid:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Oppdagede tjenester:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Antall"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Prosent"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Ingen installert program åpner {scheme}-adresser."

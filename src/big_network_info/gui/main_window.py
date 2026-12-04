@@ -23,11 +23,15 @@ from ..core.network_diagnostics import (
     DiagnosticStep,
     DiagnosticStatus,
 )
-from ..core.wol import WakeOnLan
 from .components import ScanResultsView, LoadingView
 from .welcome_screen import WelcomeScreen
 from .wifi_analyzer import WiFiAnalyzerView
 from ..utils.pdf_exporter import PDFExporter
+
+
+# An imported service file names its own access method; only these reach
+# xdg-open, so it cannot be made to open a local file or pass an option.
+XDG_OPEN_SCHEMES = frozenset({"smb", "ftp", "sftp", "rdp", "vnc"})
 
 
 class NetworkScannerApp(Adw.Application):
@@ -332,26 +336,31 @@ class NetworkScannerApp(Adw.Application):
             elif service.access_method == "https":
                 url = f"https://{ip}:{service.port}"
                 webbrowser.open(url)
-            elif service.access_method == "ssh":
-                # Show SSH username dialog
-                self.show_ssh_dialog(ip, service.port)
-            elif service.access_method == "smb":
-                url = f"smb://{ip}"
+            elif service.access_method in XDG_OPEN_SCHEMES:
+                # xdg-open hands smb and ftp to the file manager, which GIO
+                # cannot do without a gvfs mount, and rdp and vnc to KRDC.
+                if service.access_method == "smb":
+                    url = f"smb://{ip}"
+                else:
+                    url = f"{service.access_method}://{ip}:{service.port}"
+                # The file manager takes smb and ftp through xdg-open with no
+                # handler of its own; rdp and vnc need a client, and xdg-open
+                # fails silently without one.
+                if (
+                    service.access_method in ("rdp", "vnc")
+                    and Gio.AppInfo.get_default_for_uri_scheme(service.access_method) is None
+                ):
+                    self.show_error_dialog(
+                        _("No installed program opens {scheme} addresses.").format(
+                            scheme=service.access_method.upper()
+                        )
+                    )
+                    return
                 subprocess.Popen(
                     ["xdg-open", url],
                     stdout=subprocess.DEVNULL,
                     stderr=subprocess.DEVNULL,
                 )
-            elif service.access_method == "ftp":
-                url = f"ftp://{ip}:{service.port}"
-                subprocess.Popen(
-                    ["xdg-open", url],
-                    stdout=subprocess.DEVNULL,
-                    stderr=subprocess.DEVNULL,
-                )
-            elif service.access_method == "sftp":
-                # Show SFTP username dialog
-                self.show_sftp_dialog(ip, service.port)
         except Exception as e:
             self.show_error_dialog(_("Failed to open service") + f": {e}")
 
@@ -362,153 +371,6 @@ class NetworkScannerApp(Adw.Application):
         dialog.set_default_response("ok")
         dialog.set_close_response("ok")
         dialog.present(self.window)
-
-    def show_ssh_dialog(self, ip: str, port: int = 22) -> None:
-        """
-        Show SSH/SFTP connection dialog to get username and connection type.
-
-        Args:
-            ip: Target IP address
-            port: SSH port (default 22)
-        """
-        # Create dialog
-        dialog = Adw.AlertDialog.new(
-            "SSH/SFTP Connection", f"Connect to {ip}:{port}"
-        )
-
-        # Create content box
-        content_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
-        content_box.set_margin_start(12)
-        content_box.set_margin_end(12)
-        content_box.set_margin_top(12)
-        content_box.set_margin_bottom(12)
-
-        # Username entry
-        username_label = Gtk.Label(label=_("Username:"))
-        username_label.set_halign(Gtk.Align.START)
-        content_box.append(username_label)
-
-        username_entry = Gtk.Entry()
-        username_entry.set_placeholder_text(_("Enter username (e.g., root, admin, pi)"))
-        username_entry.set_text("root")  # Common default
-        content_box.append(username_entry)
-
-        # Connection type selection
-        connection_label = Gtk.Label(label=_("Connection Type:"))
-        connection_label.set_halign(Gtk.Align.START)
-        connection_label.set_margin_top(8)
-        content_box.append(connection_label)
-
-        # Radio buttons for connection type
-        ssh_radio = Gtk.CheckButton.new_with_label(
-            _("SSH Terminal (command line access)")
-        )
-        sftp_radio = Gtk.CheckButton.new_with_label(
-            _("SFTP Files (file manager access)")
-        )
-        sftp_radio.set_group(ssh_radio)
-        ssh_radio.set_active(True)  # Default to SSH
-
-        content_box.append(ssh_radio)
-        content_box.append(sftp_radio)
-
-        # Set the content
-        dialog.set_extra_child(content_box)
-
-        # Add buttons
-        dialog.add_response("cancel", _("Cancel"))
-        dialog.add_response("connect", _("Connect"))
-        dialog.set_response_appearance("connect", Adw.ResponseAppearance.SUGGESTED)
-
-        # Handle response
-        def on_response(dialog, response):
-            if response == "connect":
-                username = username_entry.get_text().strip()
-                if not username:
-                    username = "root"
-
-                if ssh_radio.get_active():
-                    self.open_ssh_terminal_with_user(ip, port, username)
-                else:
-                    self.open_sftp_with_user(ip, port, username)
-
-        dialog.set_close_response("cancel")
-        dialog.connect("response", on_response)
-
-        # Focus the entry and select all text
-        username_entry.grab_focus()
-        username_entry.select_region(0, -1)
-
-        dialog.present(self.window)
-
-    def open_ssh_terminal_with_user(self, ip: str, port: int, username: str) -> None:
-        """
-        Open SSH connection in terminal with specified username.
-
-        Args:
-            ip: Target IP address
-            port: SSH port
-            username: SSH username
-        """
-        try:
-            # Try different terminal emulators for SSH
-            terminals = [
-                ["ptyxis", "--", "ssh", f"{username}@{ip}", "-p", str(port)],
-                ["tilix", "-e", "ssh", f"{username}@{ip}", "-p", str(port)],
-                ["gnome-terminal", "--", "ssh", f"{username}@{ip}", "-p", str(port)],
-                ["konsole", "-e", "ssh", f"{username}@{ip}", "-p", str(port)],
-                ["xfce4-terminal", "-e", f"ssh {username}@{ip} -p {port}"],
-                ["xterm", "-e", f"ssh {username}@{ip} -p {port}"],
-            ]
-
-            terminal_opened = False
-            for terminal_cmd in terminals:
-                try:
-                    subprocess.Popen(
-                        terminal_cmd,
-                        stdout=subprocess.DEVNULL,
-                        stderr=subprocess.DEVNULL,
-                    )
-                    terminal_opened = True
-                    break
-                except FileNotFoundError:
-                    continue
-
-            # If no terminal could be opened, try SFTP as fallback
-            if not terminal_opened:
-                url = f"sftp://{username}@{ip}:{port}"
-                subprocess.Popen(
-                    ["xdg-open", url],
-                    stdout=subprocess.DEVNULL,
-                    stderr=subprocess.DEVNULL,
-                )
-        except Exception as e:
-            self.show_error_dialog(_("Failed to open SSH terminal") + f": {e}")
-
-    def open_sftp_with_user(self, ip: str, port: int, username: str) -> None:
-        """
-        Open SFTP connection in file manager with specified username.
-
-        Args:
-            ip: Target IP address
-            port: SFTP port
-            username: SFTP username
-        """
-        try:
-            # Construct SFTP URL
-            if port == 22:
-                sftp_url = f"sftp://{username}@{ip}"
-            else:
-                sftp_url = f"sftp://{username}@{ip}:{port}"
-
-            # Try to open in file manager
-            subprocess.Popen(
-                ["xdg-open", sftp_url],
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL,
-            )
-        except Exception as e:
-            self.show_error_dialog(_("Failed to open SFTP") + f": {e}")
 
     def on_welcome(self, action=None, param=None) -> None:
         """Show welcome screen."""
@@ -901,16 +763,22 @@ class NetworkScannerApp(Adw.Application):
         threading.Thread(target=detect_worker, daemon=True).start()
 
         self.range_row.set_show_apply_button(False)
-        # Highlight entry in a card and center it with constrained width
-        self.range_row.add_css_class("card")
-        self.range_row.set_halign(Gtk.Align.CENTER)
-        self.range_row.set_size_request(360, -1)
         auto_btn = Gtk.Button()
         auto_btn.set_icon_name("find-location-symbolic")
         auto_btn.add_css_class("flat")
+        auto_btn.set_valign(Gtk.Align.CENTER)
+        auto_btn.set_tooltip_text(_("Detect network range"))
+        auto_btn.update_property(
+            [Gtk.AccessibleProperty.LABEL], [_("Detect network range")]
+        )
         auto_btn.connect("clicked", self.on_auto_detect)
         self.range_row.add_suffix(auto_btn)
-        container.append(self.range_row)
+        range_list = Gtk.ListBox(selection_mode=Gtk.SelectionMode.NONE)
+        range_list.add_css_class("boxed-list")
+        range_list.set_halign(Gtk.Align.CENTER)
+        range_list.set_size_request(360, -1)
+        range_list.append(self.range_row)
+        container.append(range_list)
 
         # Action button
         action_btn = Gtk.Button(label=_("Start Scan"))
@@ -1381,11 +1249,17 @@ class NetworkScannerApp(Adw.Application):
         explicit destroy() is needed.
         """
         if response == "open":
-            try:
-                # Try to open the PDF with the default application
-                subprocess.run(["xdg-open", file_path], check=True)
-            except Exception as e:
-                self.show_error_dialog(_("Failed to open PDF") + f": {str(e)}")
+            launcher = Gtk.FileLauncher.new(Gio.File.new_for_path(file_path))
+            launcher.launch(self.window, None, self._on_pdf_launched)
+
+    def _on_pdf_launched(
+        self, launcher: Gtk.FileLauncher, result: Gio.AsyncResult
+    ) -> None:
+        try:
+            launcher.launch_finish(result)
+        except GLib.Error as error:
+            if not error.matches(Gtk.dialog_error_quark(), Gtk.DialogError.DISMISSED):
+                self.show_error_dialog(_("Failed to open PDF") + f": {error.message}")
 
     def on_export_diagnostics_pdf(self, button: Gtk.Button) -> None:
         """Handle diagnostics PDF export button click."""
@@ -1608,36 +1482,6 @@ class NetworkScannerApp(Adw.Application):
             details_text += f"\nDuration: {step.duration_ms}ms"
 
         print(f"Copying text: {details_text[:100]}...")
-        self.copy_to_clipboard(details_text)
-
-    def copy_step_details(self, step: DiagnosticStep) -> None:
-        """
-        Copy the details of a specific diagnostic step to clipboard.
-
-        Args:
-            step: The diagnostic step to copy details from
-        """
-        if not step.details:
-            return
-
-        status_text = {
-            DiagnosticStatus.PASSED: "✓ PASSED",
-            DiagnosticStatus.FAILED: "✗ FAILED",
-            DiagnosticStatus.WARNING: "⚠ WARNING",
-            DiagnosticStatus.RUNNING: "⟳ RUNNING",
-            DiagnosticStatus.PENDING: "⋯ PENDING",
-        }.get(step.status, "UNKNOWN")
-
-        details_text = f"{step.name}: {status_text}\n"
-        details_text += f"Description: {step.description}\n"
-        details_text += f"Details: {step.details}"
-
-        if step.troubleshooting_tip and step.status == DiagnosticStatus.FAILED:
-            details_text += f"\nTroubleshooting: {step.troubleshooting_tip}"
-
-        if step.duration_ms > 0:
-            details_text += f"\nDuration: {step.duration_ms}ms"
-
         self.copy_to_clipboard(details_text)
 
     def on_copy_all_diagnostics(self, button: Gtk.Button) -> None:

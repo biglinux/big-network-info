@@ -87,7 +87,7 @@ msgstr "Скопировано!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Большая информация о сети - Сканер сети"
+msgstr "Big Network Info - Сканер сети"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -2762,3 +2762,52 @@ msgstr "Получение MAC-адресов..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "хосты"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Время отклика"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Службы"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Определить диапазон сети"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-адрес:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-адрес:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Не обнаружено"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Поставщик:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Время отклика:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Обнаруженные службы:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Количество"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Процент"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Не установлена программа, открывающая адреса {scheme}."

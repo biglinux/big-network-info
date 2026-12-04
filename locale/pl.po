@@ -87,7 +87,7 @@ msgstr "Skopiowane!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Duża informacja o sieci - skaner sieciowy"
+msgstr "Big Network Info - skaner sieciowy"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -1850,7 +1850,7 @@ msgstr "Nie udało się sprawdzić zewnętrznego adresu IP:"
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Rozwiązano: {domeny}"
+msgstr "Rozwiązano: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
@@ -2227,3 +2227,52 @@ msgstr "Pobieranie adresów MAC..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "hosty"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Czas odpowiedzi"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Usługi"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Wykryj zakres sieci"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "Adres IP:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "Adres MAC:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Nie wykryto"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Dostawca:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Czas odpowiedzi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Wykryte usługi:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Liczba"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Procent"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Żaden zainstalowany program nie otwiera adresów {scheme}."

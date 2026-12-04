@@ -87,7 +87,7 @@ msgstr "Kopeeritud!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Suur Võrguteave - Võrgu Skanner"
+msgstr "Big Network Info - Võrgu Skanner"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -312,7 +312,7 @@ msgstr "Skaneeri oma võrku, et leida seadmeid ja teenuseid."
 #
 # File: big-network-info/usr/share/biglinux/network-info/src/gui/main_window.py, line: 839
 msgid "Network Range"
-msgstr "Võrgu ulatus"
+msgstr "Võrgu vahemik"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 863
@@ -1021,7 +1021,7 @@ msgstr "Kopeeri MAC-aadress"
 #
 # File: big-network-info/src/gui/components.py, line: 566
 msgid "Vendor"
-msgstr "Müüja"
+msgstr "Tootja"
 
 #
 # File: big-network-info/src/gui/components.py, line: 571
@@ -2768,3 +2768,52 @@ msgstr "MAC-aadresside hankimine..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "hostid"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Vastuseaeg"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Teenused"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Tuvasta võrgu vahemik"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-aadress:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-aadress:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Ei tuvastatud"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Tootja:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Vastuseaeg:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Tuvastatud teenused:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Arv"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Protsent"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Ükski paigaldatud programm ei ava {scheme}-aadresse."

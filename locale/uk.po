@@ -87,7 +87,7 @@ msgstr "Скопійовано!"
 #
 # File: big-network-info/src/gui/main_window.py, line: 73
 msgid "Big Network Info - Network Scanner"
-msgstr "Велика мережа Інформація - Сканер мережі"
+msgstr "Big Network Info - Сканер мережі"
 
 #
 # File: big-network-info/src/gui/main_window.py, line: 90
@@ -1001,7 +1001,7 @@ msgstr "Інформація про пристрій"
 #
 # File: big-network-info/src/gui/components.py, line: 532
 msgid "IP Address"
-msgstr "IP-адрес"
+msgstr "IP-адреса"
 
 #
 # File: big-network-info/src/gui/components.py, line: 537
@@ -1011,7 +1011,7 @@ msgstr "Скопіювати IP-адресу"
 #
 # File: big-network-info/src/gui/components.py, line: 549
 msgid "MAC Address"
-msgstr "MAC-адрес"
+msgstr "MAC-адреса"
 
 #
 # File: big-network-info/src/gui/components.py, line: 554
@@ -2385,7 +2385,7 @@ msgstr "Не вдалося перевірити зовнішню IP-адрес�
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 688
 #, python-brace-format
 msgid "Resolved: {domains}"
-msgstr "Вирішено: {доменів}"
+msgstr "Вирішено: {domains}"
 
 #
 # File: big-network-info/src/big_network_info/core/network_diagnostics.py, line: 693
@@ -2762,3 +2762,52 @@ msgstr "Отримання MAC-адрес..."
 # File: big-network-info/usr/share/biglinux/network-info/src/core/scanner.py, line: 1106
 msgid "hosts"
 msgstr "хости"
+
+#: src/big_network_info/gui/components.py
+msgid "Response Time"
+msgstr "Час відгуку"
+
+#: src/big_network_info/gui/components.py
+msgid "Services"
+msgstr "Служби"
+
+#: src/big_network_info/gui/main_window.py
+msgid "Detect network range"
+msgstr "Визначити діапазон мережі"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "IP Address:"
+msgstr "IP-адреса:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "MAC Address:"
+msgstr "MAC-адреса:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Not detected"
+msgstr "Не виявлено"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Vendor:"
+msgstr "Постачальник:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Response Time:"
+msgstr "Час відгуку:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Services Detected:"
+msgstr "Виявлені служби:"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Count"
+msgstr "Кількість"
+
+#: src/big_network_info/utils/pdf_exporter.py
+msgid "Percentage"
+msgstr "Відсоток"
+
+#
+# File: big-network-info/src/big_network_info/gui/main_window.py, line: 349
+msgid "No installed program opens {scheme} addresses."
+msgstr "Немає встановленої програми, що відкриває адреси {scheme}."
