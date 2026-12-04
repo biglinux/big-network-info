@@ -344,14 +344,13 @@ class ConfigManager:
         Returns:
             Tuple of (success, number_imported)
         """
+        # Every entry is read before the services change, so a damaged file
+        # leaves them as they were.
         try:
             with open(file_path, "r") as f:
                 data = json.load(f)
 
-            if replace:
-                self.config.custom_services = []
-
-            imported_count = 0
+            services = []
             for service_data in data.get("custom_services", []):
                 try:
                     port = service_data["port"]
@@ -359,20 +358,29 @@ class ConfigManager:
                     # or xdg-open; anything but a port number is refused.
                     if type(port) is not int or not 1 <= port <= 65535:
                         continue
-                    service = ServiceInfo(
-                        name=service_data["name"],
-                        port=port,
-                        protocol=service_data["protocol"],
-                        description=service_data["description"],
-                        access_method=service_data.get("access_method", ""),
+                    services.append(
+                        ServiceInfo(
+                            name=service_data["name"],
+                            port=port,
+                            protocol=service_data["protocol"],
+                            description=service_data["description"],
+                            access_method=service_data.get("access_method", ""),
+                        )
                     )
-
-                    if not self.is_port_in_use(service.port, service.protocol):
-                        if self.add_custom_service(service):
-                            imported_count += 1
                 except KeyError:
                     continue
-
-            return True, imported_count
         except Exception:
             return False, 0
+
+        previous = self.config.custom_services
+        if replace:
+            self.config.custom_services = []
+        imported_count = 0
+        for service in services:
+            if not self.is_port_in_use(service.port, service.protocol):
+                if self.add_custom_service(service):
+                    imported_count += 1
+        if replace and not imported_count:
+            # Nothing was saved in their place, so the saved services stay.
+            self.config.custom_services = previous
+        return True, imported_count
