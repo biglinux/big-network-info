@@ -685,13 +685,13 @@ class NetworkDiagnostics:
                         continue
 
             if resolved_domains:
-                step.details = _("Resolved: {domains}").format(
-                    domains=", ".join(resolved_domains)
+                step.details = _("Resolved: {}").format(
+                    ", ".join(resolved_domains)
                 )
                 return True
             else:
-                step.details = _("Failed to resolve any test domains: {domains}").format(
-                    domains=", ".join(test_domains)
+                step.details = _("Failed to resolve any test domains: {}").format(
+                    ", ".join(test_domains)
                 )
                 return False
 
